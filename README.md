@@ -440,10 +440,10 @@ MIT License — free to use, modify, and distribute with attribution.
 ## 👤 Author
 
 **Bunny**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+- GitHub: [@your-username](https://github.com/ramesh903566)
+- LinkedIn: [your-profile](linkedin.com/in/ramesh988025)
 
 ---
 
-> Built as part of a 20-month ML + Full-Stack Engineering roadmap.
+> Built as part of a  ML + Full-Stack Engineering.
 > Stack: Python · FastAPI · Scikit-learn · XGBoost · Docker · Render
